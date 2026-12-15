@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:block/candleinthestand"
+    },
+    "facing=east": {
+      "model": "illiasaddon:block/candleinthestand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:block/candleinthestand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:block/candleinthestand",
+      "y": 270
+    }
+  }
+}

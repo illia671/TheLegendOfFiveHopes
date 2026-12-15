@@ -1,0 +1,7 @@
+{
+  "parent": "thelegendoffivehopes:custom/orrange_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehopes:block/orrange_phoenix_miraculous",
+    "particle": "thelegendoffivehopes:item/air_phoenix_miraculous"
+  }
+}

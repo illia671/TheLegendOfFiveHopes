@@ -1,0 +1,266 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenix_menu.png",
+          "use1Xscale": true,
+          "x": 136,
+          "y": 32
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenPhoenixPreferencMenu"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 189,
+          "y": 176
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc0.png",
+          "use1Xscale": true,
+          "x": 154,
+          "y": 41
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc1.png",
+          "use1Xscale": true,
+          "x": 197,
+          "y": 40
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc2.png",
+          "use1Xscale": true,
+          "x": 250,
+          "y": 39
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc3.png",
+          "use1Xscale": true,
+          "x": 159,
+          "y": 73
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc4.png",
+          "use1Xscale": true,
+          "x": 199,
+          "y": 72
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc5.png",
+          "use1Xscale": true,
+          "x": 241,
+          "y": 72
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc6.png",
+          "use1Xscale": true,
+          "x": 155,
+          "y": 105
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc7.png",
+          "use1Xscale": true,
+          "x": 194,
+          "y": 105
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc8.png",
+          "use1Xscale": true,
+          "x": 249,
+          "y": 105
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixcamopreferenc9.png",
+          "use1Xscale": true,
+          "x": 200,
+          "y": 134
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure0"
+          },
+          "x": 154,
+          "y": 40
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo1",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure1"
+          },
+          "x": 198,
+          "y": 41
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo2",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure2"
+          },
+          "x": 240,
+          "y": 39
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo3",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure3"
+          },
+          "x": 154,
+          "y": 73
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo4",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure4"
+          },
+          "x": 198,
+          "y": 72
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo5",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure5"
+          },
+          "x": 238,
+          "y": 72
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo6",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure6"
+          },
+          "x": 154,
+          "y": 105
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo7",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure7"
+          },
+          "x": 198,
+          "y": 105
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo8",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure8"
+          },
+          "x": 240,
+          "y": 105
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_empty_button_camo9",
+          "image": "phoenix_empty_button_camo.png",
+          "hoveredImage": "phoenix_border_button_camo.png",
+          "onClick": {
+            "name": "GivePhoenixCamoVariableProcedure9"
+          },
+          "x": 198,
+          "y": 134
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

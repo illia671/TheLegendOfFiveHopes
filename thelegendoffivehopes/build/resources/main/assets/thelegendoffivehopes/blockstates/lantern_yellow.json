@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:block/lantern_yellow"
+    },
+    "facing=east": {
+      "model": "illiasaddon:block/lantern_yellow",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:block/lantern_yellow",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:block/lantern_yellow",
+      "y": 270
+    }
+  }
+}

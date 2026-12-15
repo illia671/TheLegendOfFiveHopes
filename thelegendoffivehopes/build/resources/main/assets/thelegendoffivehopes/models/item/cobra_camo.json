@@ -1,0 +1,81 @@
+{
+  "parent": "illiasaddon:custom/cobracamofelix",
+  "textures": {
+    "0": "illiasaddon:block/cobracamofelix",
+    "particle": "illiasaddon:item/cobracamo4"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 1
+      },
+      "model": "illiasaddon:item/cobra_camo_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 0
+      },
+      "model": "illiasaddon:item/cobra_camo_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 2
+      },
+      "model": "illiasaddon:item/cobra_camo_2"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 3
+      },
+      "model": "illiasaddon:item/cobra_camo_3"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 4
+      },
+      "model": "illiasaddon:item/cobra_camo_4"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 5
+      },
+      "model": "illiasaddon:item/cobra_camo_5"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 6
+      },
+      "model": "illiasaddon:item/cobra_camo_6"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 7
+      },
+      "model": "illiasaddon:item/cobra_camo_7"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 8
+      },
+      "model": "illiasaddon:item/cobra_camo_8"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 9
+      },
+      "model": "illiasaddon:item/cobra_camo_9"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 10
+      },
+      "model": "illiasaddon:item/cobra_camo_10"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_camo_camo": 11
+      },
+      "model": "illiasaddon:item/cobra_camo_11"
+    }
+  ]
+}

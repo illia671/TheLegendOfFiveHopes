@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/cobracamogreen",
+  "textures": {
+    "0": "illiasaddon:block/cobracamogreen",
+    "particle": "illiasaddon:item/cobracamogreen"
+  }
+}

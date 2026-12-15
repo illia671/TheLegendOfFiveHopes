@@ -1,0 +1,15 @@
+{
+  "parent": "illiasaddon:custom/minibox1",
+  "textures": {
+    "0": "illiasaddon:block/mini_box2_1",
+    "particle": "illiasaddon:item/mini_box2_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:minibox_minibox_open": 1
+      },
+      "model": "illiasaddon:item/minibox_0"
+    }
+  ]
+}

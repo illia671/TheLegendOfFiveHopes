@@ -1,0 +1,130 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": true,
+			"animation_length": 1.0638,
+			"bones": {
+				"bone": {
+					"rotation": {
+						"0.0": {
+							"vector": [-6.49282, 26.07974, -139.50184],
+							"easing": "linear"
+						},
+						"0.3251": {
+							"vector": [-74.19473, 87.95112, -193.25209],
+							"easing": "linear"
+						},
+						"0.4433": {
+							"vector": [-14.87827, 10.98285, -81.81829],
+							"easing": "linear"
+						},
+						"0.5615": {
+							"vector": [-33.68089, -25.2412, -71.8671],
+							"easing": "linear"
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [1, 1, -10],
+							"easing": "linear"
+						},
+						"0.3251": {
+							"vector": [-8, -0.25, -6],
+							"easing": "linear"
+						},
+						"0.4433": {
+							"vector": [-9, 3.75, -1],
+							"easing": "linear"
+						},
+						"0.5615": {
+							"vector": [-5.5, 0.5, 4.25],
+							"easing": "linear"
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.1773": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.4137": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.6206": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						}
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"vector": [0, 0, 0],
+						"easing": "linear"
+					},
+					"scale": {
+						"0.0": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.4433": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.5319": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.6501": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.7979": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						}
+					}
+				},
+				"bone3": {
+					"rotation": {
+						"0.6206": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.7979": {
+							"vector": [95, 0, 0],
+							"easing": "linear"
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.5615": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						},
+						"0.6501": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.7683": {
+							"vector": [1, 1, 1],
+							"easing": "linear"
+						},
+						"0.9161": {
+							"vector": [0, 0, 0],
+							"easing": "linear"
+						}
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/lanternred",
+  "textures": {
+    "all": "illiasaddon:block/lanternred",
+    "particle": "illiasaddon:block/lanternred",
+    "0": "illiasaddon:block/lanternred"
+  },
+  "render_type": "cutout_mipped"
+}

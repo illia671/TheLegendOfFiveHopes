@@ -1,0 +1,640 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenix_menu.png",
+          "use1Xscale": true,
+          "x": 0,
+          "y": 31
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenPhoenixPreferencMenu"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 0,
+          "y": 196
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenix_menu.png",
+          "use1Xscale": true,
+          "x": 155,
+          "y": 31
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button1",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit0"
+          },
+          "x": 11,
+          "y": 40
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button11",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit1"
+          },
+          "x": 84,
+          "y": 40
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button12",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit11"
+          },
+          "x": 11,
+          "y": 68
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button13",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit2"
+          },
+          "x": 84,
+          "y": 68
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button14",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit3"
+          },
+          "x": 11,
+          "y": 97
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button15",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit4"
+          },
+          "x": 84,
+          "y": 97
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button16",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit6"
+          },
+          "x": 11,
+          "y": 128
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button17",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit5"
+          },
+          "x": 84,
+          "y": 128
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button18",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit7"
+          },
+          "x": 11,
+          "y": 158
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button19",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit8"
+          },
+          "x": 84,
+          "y": 158
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button110",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit9"
+          },
+          "x": 165,
+          "y": 40
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button111",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit10"
+          },
+          "x": 236,
+          "y": 40
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button112",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "GiveSuit12"
+          },
+          "x": 165,
+          "y": 68
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_phenykurat",
+          "text": {
+            "fixedValue": "PhenyKurat"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 15,
+          "y": 44
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_delaksdele",
+          "text": {
+            "fixedValue": "DelaksDele"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 89,
+          "y": 44
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button113",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "x": 165,
+          "y": 158
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_delaks_s6",
+          "text": {
+            "fixedValue": "Delaks S6"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 72
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_phendicare",
+          "text": {
+            "fixedValue": "PhenDiCare"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 87,
+          "y": 72
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_phenyla",
+          "text": {
+            "fixedValue": "Phenyla"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 23,
+          "y": 101
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_remantua",
+          "text": {
+            "fixedValue": "Remantua"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 93,
+          "y": 101
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_lecrade",
+          "text": {
+            "fixedValue": "Lecrade"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 13,
+          "y": 129
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_montua",
+          "text": {
+            "fixedValue": "Montua"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 38,
+          "y": 136
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_missphenura",
+          "text": {
+            "fixedValue": "MissPhenura"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 12,
+          "y": 162
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_lemonsua",
+          "text": {
+            "fixedValue": "Lemonsua"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 94,
+          "y": 132
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_kellamuler",
+          "text": {
+            "fixedValue": "KellaMuler"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 88,
+          "y": 160
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ta",
+          "text": {
+            "fixedValue": "ta"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 132,
+          "y": 168
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_fenixlord",
+          "text": {
+            "fixedValue": "FenixLord"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 173,
+          "y": 44
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ladypyrus",
+          "text": {
+            "fixedValue": "LadyPyrus"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 242,
+          "y": 44
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_pherolo",
+          "text": {
+            "fixedValue": "Pherolo"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 177,
+          "y": 72
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_guardians",
+          "text": {
+            "fixedValue": "Guardians:"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 170,
+          "y": 162
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "name",
+          "name": "name",
+          "width": 120,
+          "height": 20,
+          "x": 309,
+          "y": 156
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button114",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "x": 343,
+          "y": 178
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "PhoenixArmorrGUI"
+          },
+          "scale": 54,
+          "rotationX": 0,
+          "followMouseMovement": true,
+          "x": 363,
+          "y": 117
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_enter",
+          "text": {
+            "fixedValue": "Enter"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 361,
+          "y": 182
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 165,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter1",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 200,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter2",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 182,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter3",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 236,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter4",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 270,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_thehunter5",
+          "text": {
+            "fixedValue": "made by TheHunter"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 252,
+          "y": 37
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_koliksbro",
+          "text": {
+            "fixedValue": "made by koliksbro"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 166,
+          "y": 66
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_koliksbro1",
+          "text": {
+            "fixedValue": "made by koliksbro"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 200,
+          "y": 66
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_made_by_koliksbro2",
+          "text": {
+            "fixedValue": "made by koliksbro"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 182,
+          "y": 66
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

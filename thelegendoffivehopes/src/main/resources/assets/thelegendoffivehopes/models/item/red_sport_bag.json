@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/sportbagred",
+  "textures": {
+    "0": "illiasaddon:block/sportbagred",
+    "particle": "illiasaddon:item/sportbagred"
+  }
+}

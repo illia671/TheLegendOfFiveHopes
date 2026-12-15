@@ -1,0 +1,98 @@
+{
+  "_fv": 60,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": true,
+    "textureHelmet": "phoenixsuititem",
+    "enableBody": true,
+    "textureBody": "phoenixsuititem",
+    "enableLeggings": true,
+    "textureLeggings": "phoenixsuititem",
+    "enableBoots": true,
+    "textureBoots": "phoenixsuititem",
+    "onHelmetTick": {
+      "name": "SuitAbilityProperties"
+    },
+    "onBodyTick": {
+      "name": "SuitAbilityProperties"
+    },
+    "onLeggingsTick": {
+      "name": "SuitAbilityProperties"
+    },
+    "onBootsTick": {
+      "name": "SuitAbilityProperties"
+    },
+    "creativeTab": {
+      "value": "No creative tab entry"
+    },
+    "armorTextureFile": "t",
+    "helmetName": "Helmet Delaks Dele S6",
+    "bodyName": "Chestplate Delaks Dele S6",
+    "leggingsName": "Leggings Delaks Dele S6",
+    "bootsName": "Boots Delaks Dele S6",
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
+    "helmetModelName": "ModelDelaksDeleS6",
+    "helmetModelPart": "Head",
+    "helmetModelTexture": "delaksdeles6.png",
+    "bodyModelName": "ModelDelaksDeleS6",
+    "bodyModelPart": "Body",
+    "armsModelPartL": "LeftArm",
+    "armsModelPartR": "RightArm",
+    "bodyModelTexture": "delaksdeles6.png",
+    "leggingsModelName": "Default",
+    "leggingsModelPartL": "Leggings L",
+    "leggingsModelPartR": "Leggings R",
+    "leggingsModelTexture": "From armor",
+    "bootsModelName": "ModelDelaksDeleS6",
+    "bootsModelPartL": "LeftLeg",
+    "bootsModelPartR": "RightLeg",
+    "bootsModelTexture": "delaksdeles6.png",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetImmuneToFire": false,
+    "bodyImmuneToFire": false,
+    "leggingsImmuneToFire": false,
+    "bootsImmuneToFire": false,
+    "helmetPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bodyPiglinNeutral": {
+      "fixedValue": false
+    },
+    "leggingsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bootsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "maxDamage": 150,
+    "damageValueHelmet": 2,
+    "damageValueBody": 6,
+    "damageValueLeggings": 5,
+    "damageValueBoots": 2,
+    "enchantability": 9,
+    "toughness": 0.0,
+    "knockbackResistance": 0.0,
+    "equipSound": {
+      "value": ""
+    },
+    "repairItems": []
+  }
+}

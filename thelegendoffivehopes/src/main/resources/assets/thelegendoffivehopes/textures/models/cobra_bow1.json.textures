@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "cobra_bow1",
+        "missing": "cobra_bow1"
+      },
+      "name": "default"
+    }
+  }
+}

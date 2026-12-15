@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/candle_in_stand",
+  "textures": {
+    "all": "illiasaddon:block/candle_in_stand",
+    "particle": "illiasaddon:block/candle_in_stand",
+    "0": "illiasaddon:block/candle_in_stand"
+  },
+  "render_type": "cutout_mipped"
+}

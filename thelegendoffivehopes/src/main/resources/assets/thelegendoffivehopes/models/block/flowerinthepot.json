@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/flower_pot",
+  "textures": {
+    "all": "illiasaddon:block/flower_pot",
+    "particle": "illiasaddon:block/flower_pot",
+    "0": "illiasaddon:block/flower_pot"
+  },
+  "render_type": "cutout_mipped"
+}

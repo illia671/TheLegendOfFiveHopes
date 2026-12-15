@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "fire_cobra_camo",
+        "4": "fire_cobra_camo_outline"
+      },
+      "name": "default"
+    }
+  }
+}

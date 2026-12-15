@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "illiasaddon:block/smoth_sand_ston_slab"
+    },
+    "type=top": {
+      "model": "illiasaddon:block/smoth_sand_ston_slab_top"
+    },
+    "type=double": {
+      "model": "illiasaddon:block/smoth_sand_ston_slab_full"
+    }
+  }
+}

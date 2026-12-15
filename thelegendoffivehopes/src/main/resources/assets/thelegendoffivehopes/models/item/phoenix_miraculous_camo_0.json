@@ -1,0 +1,7 @@
+{
+  "parent": "thelegendoffivehope:custom/fire_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehope:block/fire_phoenix_miraculous",
+    "particle": "thelegendoffivehope:item/orrange_phoenix_miraculous"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/orrangebag",
+  "textures": {
+    "0": "illiasaddon:block/orrangebag",
+    "particle": "illiasaddon:item/orrangebag"
+  }
+}

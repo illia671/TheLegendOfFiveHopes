@@ -1,0 +1,1810 @@
+{
+  "mod_elements": [
+    {
+      "name": "PhoenixMiraculousSlot",
+      "type": "curiosslot",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_miraculous_slot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curios/tags/items/phoenix_miraculous_slot.json"
+        ]
+      },
+      "path": "~/Phoenix/Miraculous"
+    },
+    {
+      "name": "ActivePhoenixMiraculous",
+      "type": "curiosbauble",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "active_phoenix_miraculous",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/active_phoenix_miraculous.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/ActivePhoenixMiraculousItem.java"
+        ]
+      },
+      "path": "~/Phoenix/Miraculous"
+    },
+    {
+      "name": "EgyptMiraculousAddon",
+      "type": "tab",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "egypt_miraculous_addon",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PhoenixCamoZnachieniieSvoistva",
+      "type": "procedure",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_camo_znachieniie_svoistva",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/PhoenixCamoZnachieniieSvoistvaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Miraculous"
+    },
+    {
+      "name": "PhoenixCamo",
+      "type": "curiosbauble",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_camo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_7.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_9.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_1.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_4.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_2.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhoenixCamoItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_6.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_5.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_0.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_8.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_camo_3.json"
+        ]
+      },
+      "path": "~/Phoenix/Miraculous"
+    },
+    {
+      "name": "KleiderProcedure",
+      "type": "procedure",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kleider_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/KleiderProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "EgyptGeneralMenu",
+      "type": "gui",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "egypt_general_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/EgyptGeneralMenuButtonMessage.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/world/inventory/EgyptGeneralMenuMenu.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/gui/EgyptGeneralMenuScreen.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "PhoenixPreferencMenu",
+      "type": "gui",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/world/inventory/PhoenixPreferencMenuMenu.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/PhoenixPreferencMenuButtonMessage.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/gui/PhoenixPreferencMenuScreen.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "PheonixCamoPreferencMenu",
+      "type": "gui",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pheonix_camo_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/PheonixCamoPreferencMenuButtonMessage.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/gui/PheonixCamoPreferencMenuScreen.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/world/inventory/PheonixCamoPreferencMenuMenu.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure0",
+      "type": "procedure",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_0",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure0Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure1",
+      "type": "procedure",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure2",
+      "type": "procedure",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure3",
+      "type": "procedure",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure3Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure4",
+      "type": "procedure",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_4",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure4Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure5",
+      "type": "procedure",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_5",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure5Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure6",
+      "type": "procedure",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_6",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure6Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure7",
+      "type": "procedure",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_7",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure7Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure8",
+      "type": "procedure",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_8",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure8Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "GivePhoenixCamoVariableProcedure9",
+      "type": "procedure",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_camo_variable_procedure_9",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixCamoVariableProcedure9Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Camo"
+    },
+    {
+      "name": "OpenGeneralEgyptMenu",
+      "type": "procedure",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_general_egypt_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/OpenGeneralEgyptMenuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/OpenPreferencProcedure"
+    },
+    {
+      "name": "OpenPhoenixPreferencMenu",
+      "type": "procedure",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_phoenix_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/OpenPhoenixPreferencMenuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/OpenPreferencProcedure"
+    },
+    {
+      "name": "OpenPhoenixPreferencCamoMenu",
+      "type": "procedure",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_phoenix_preferenc_camo_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/OpenPhoenixPreferencCamoMenuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/OpenPreferencProcedure"
+    },
+    {
+      "name": "GeneralMenu",
+      "type": "command",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "general_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/command/GeneralMenuCommand.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "CustomTooltipHandler",
+      "type": "code",
+      "sortid": 26,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "custom_tooltip_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/CustomTooltipHandler.java"
+        ]
+      }
+    },
+    {
+      "name": "Phoenyck",
+      "type": "animatedentity",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenyck",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/entity/PhoenyckEntity.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/renderer/PhoenyckRenderer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/entity/model/PhoenyckModel.java"
+        ]
+      },
+      "path": "~/Phoenix/Kwamy"
+    },
+    {
+      "name": "PhoenixGlowOrb",
+      "type": "animatedentity",
+      "sortid": 28,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_glow_orb",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/renderer/PhoenixGlowOrbRenderer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/entity/PhoenixGlowOrbEntity.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/entity/layer/PhoenixGlowOrbLayer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/entity/model/PhoenixGlowOrbModel.java"
+        ]
+      },
+      "path": "~/Phoenix/Kwamy"
+    },
+    {
+      "name": "KwamyPhoenixApearFromMiraculous",
+      "type": "procedure",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kwamy_phoenix_apear_from_miraculous",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/KwamyPhoenixApearFromMiraculousProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Miraculous"
+    },
+    {
+      "name": "Action1",
+      "type": "keybind",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "action_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/Action1Message.java"
+        ]
+      },
+      "path": "~/Keybinds"
+    },
+    {
+      "name": "Action2",
+      "type": "keybind",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "action_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/Action2Message.java"
+        ]
+      },
+      "path": "~/Keybinds"
+    },
+    {
+      "name": "Detransformation",
+      "type": "keybind",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "detransformation",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/DetransformationMessage.java"
+        ]
+      },
+      "path": "~/Keybinds"
+    },
+    {
+      "name": "KwamyHide",
+      "type": "keybind",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kwamy_hide",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/KwamyHideMessage.java"
+        ]
+      },
+      "path": "~/Keybinds"
+    },
+    {
+      "name": "WeaponMode",
+      "type": "keybind",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weapon_mode",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/WeaponModeMessage.java"
+        ]
+      },
+      "path": "~/Keybinds"
+    },
+    {
+      "name": "HKwamyRenounce",
+      "type": "procedure",
+      "sortid": 35,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "h_kwamy_renounce",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/HKwamyRenounceProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Keybinds/Procedures"
+    },
+    {
+      "name": "PKwamyHide",
+      "type": "procedure",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "p_kwamy_hide",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/PKwamyHideProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Keybinds/Procedures"
+    },
+    {
+      "name": "PenyKurat",
+      "type": "armor",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "peny_kurat",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/peny_kurat_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/peny_kurat_leggings.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PenyKuratItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/peny_kurat_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/peny_kurat_chestplate.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "SuitAbilityProperties",
+      "type": "procedure",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "suit_ability_properties",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/SuitAbilityPropertiesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Suits/Procedures"
+    },
+    {
+      "name": "DelaksDele",
+      "type": "armor",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "delaks_dele",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_chestplate.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/DelaksDeleItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_leggings.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "DelaksDeleS6",
+      "type": "armor",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "delaks_dele_s_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_s_6_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_s_6_leggings.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_s_6_chestplate.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/DelaksDeleS6Item.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/delaks_dele_s_6_helmet.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "PhenDiCare",
+      "type": "armor",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phen_di_care",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phen_di_care_helmet.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhenDiCareItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phen_di_care_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phen_di_care_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phen_di_care_leggings.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "Phenyla",
+      "type": "armor",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phenyla",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phenyla_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phenyla_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phenyla_leggings.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phenyla_chestplate.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhenylaItem.java"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "Remantua",
+      "type": "armor",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "remantua",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/remantua_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/remantua_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/remantua_leggings.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/RemantuaItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/remantua_helmet.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "Lemonsua",
+      "type": "armor",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lemonsua",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lemonsua_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lemonsua_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lemonsua_leggings.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/LemonsuaItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lemonsua_boots.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "Lecrademontua",
+      "type": "armor",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lecrademontua",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lecrademontua_chestplate.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/LecrademontuaItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lecrademontua_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lecrademontua_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lecrademontua_leggings.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "MissPhenura",
+      "type": "armor",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miss_phenura",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/miss_phenura_leggings.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/miss_phenura_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/miss_phenura_boots.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/MissPhenuraItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/miss_phenura_helmet.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "KellaMulerta",
+      "type": "armor",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kella_mulerta",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/kella_mulerta_leggings.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/KellaMulertaItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/kella_mulerta_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/kella_mulerta_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/kella_mulerta_chestplate.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "FenixLord",
+      "type": "armor",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fenix_lord",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/fenix_lord_boots.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/FenixLordItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/fenix_lord_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/fenix_lord_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/fenix_lord_leggings.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "LadyPyrus",
+      "type": "armor",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lady_pyrus",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/LadyPyrusItem.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lady_pyrus_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lady_pyrus_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lady_pyrus_chestplate.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/lady_pyrus_leggings.json"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "Pherolo",
+      "type": "armor",
+      "sortid": 50,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pherolo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/pherolo_leggings.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/pherolo_boots.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/pherolo_helmet.json",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/pherolo_chestplate.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PheroloItem.java"
+        ]
+      },
+      "path": "~/Phoenix/Suits"
+    },
+    {
+      "name": "PhoenixSuitsPreferencMenu",
+      "type": "gui",
+      "sortid": 51,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_suits_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/PhoenixSuitsPreferencMenuButtonMessage.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/world/inventory/PhoenixSuitsPreferencMenuMenu.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/gui/PhoenixSuitsPreferencMenuScreen.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "PhoenixArmorrGUI",
+      "type": "procedure",
+      "sortid": 52,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_armorr_gui",
+      "metadata": {
+        "return_type": "entity",
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/PhoenixArmorrGUIProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "GiveSuit0",
+      "type": "procedure",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_0",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit0Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit1",
+      "type": "procedure",
+      "sortid": 54,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit2",
+      "type": "procedure",
+      "sortid": 55,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit3",
+      "type": "procedure",
+      "sortid": 56,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit3Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit4",
+      "type": "procedure",
+      "sortid": 57,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_4",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit4Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit5",
+      "type": "procedure",
+      "sortid": 58,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_5",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit5Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit6",
+      "type": "procedure",
+      "sortid": 59,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_6",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit6Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit7",
+      "type": "procedure",
+      "sortid": 60,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_7",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit7Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit8",
+      "type": "procedure",
+      "sortid": 61,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_8",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit8Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit9",
+      "type": "procedure",
+      "sortid": 62,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_9",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit9Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit10",
+      "type": "procedure",
+      "sortid": 63,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_10",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit10Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit11",
+      "type": "procedure",
+      "sortid": 64,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_11",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit11Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "GiveSuit12",
+      "type": "procedure",
+      "sortid": 65,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_suit_12",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GiveSuit12Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Suits"
+    },
+    {
+      "name": "OpenPhoenixSuitsPreferencMenu",
+      "type": "procedure",
+      "sortid": 66,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_phoenix_suits_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/OpenPhoenixSuitsPreferencMenuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/OpenPreferencProcedure"
+    },
+    {
+      "name": "FireFlame",
+      "type": "particle",
+      "sortid": 67,
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "fire_flame",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/particles/fire_flame.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/particle/FireFlameParticle.java"
+        ]
+      },
+      "path": "~/Phoenix/Particles"
+    },
+    {
+      "name": "PhoenixWeapon1",
+      "type": "animateditem",
+      "sortid": 68,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_weapon_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/renderer/PhoenixWeapon1ItemRenderer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhoenixWeapon1Item.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_weapon_1.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/model/PhoenixWeapon1ItemModel.java"
+        ]
+      },
+      "path": "~/Phoenix/Weapon"
+    },
+    {
+      "name": "PhoenixWeapon2",
+      "type": "animateditem",
+      "sortid": 69,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_weapon_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/model/PhoenixWeapon2ItemModel.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_weapon_2.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/renderer/PhoenixWeapon2ItemRenderer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhoenixWeapon2Item.java"
+        ]
+      },
+      "path": "~/Phoenix/Weapon"
+    },
+    {
+      "name": "PhoenixWeapon3",
+      "type": "animateditem",
+      "sortid": 70,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_weapon_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhoenixWeapon3Item.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/model/PhoenixWeapon3ItemModel.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/renderer/PhoenixWeapon3ItemRenderer.java",
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_weapon_3.json"
+        ]
+      },
+      "path": "~/Phoenix/Weapon"
+    },
+    {
+      "name": "PhoenixWeapon4",
+      "type": "animateditem",
+      "sortid": 71,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_weapon_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/thelegendoffivehopes/models/item/phoenix_weapon_4.json",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/model/PhoenixWeapon4ItemModel.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/renderer/PhoenixWeapon4ItemRenderer.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/item/PhoenixWeapon4Item.java"
+        ]
+      },
+      "path": "~/Phoenix/Weapon"
+    },
+    {
+      "name": "PhoenixWeaponPreferencMenu",
+      "type": "gui",
+      "sortid": 72,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phoenix_weapon_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/client/gui/PhoenixWeaponPreferencMenuScreen.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/network/PhoenixWeaponPreferencMenuButtonMessage.java",
+          "src/main/java/net/mcreator/thelegendoffivehopes/world/inventory/PhoenixWeaponPreferencMenuMenu.java"
+        ]
+      },
+      "path": "~/Phoenix/Menu"
+    },
+    {
+      "name": "GivePhoenixWeapon1",
+      "type": "procedure",
+      "sortid": 73,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_weapon_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixWeapon1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Weapon"
+    },
+    {
+      "name": "GivePhoenixWeapon2",
+      "type": "procedure",
+      "sortid": 74,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_weapon_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixWeapon2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Weapon"
+    },
+    {
+      "name": "GivePhoenixWeapon3",
+      "type": "procedure",
+      "sortid": 75,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_weapon_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixWeapon3Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Weapon"
+    },
+    {
+      "name": "GivePhoenixWeapon4",
+      "type": "procedure",
+      "sortid": 76,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "give_phoenix_weapon_4",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/GivePhoenixWeapon4Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/GiveVariablesProcedures/Weapon"
+    },
+    {
+      "name": "OpenPhoenixWeaponPreferencMenu",
+      "type": "procedure",
+      "sortid": 77,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_phoenix_weapon_preferenc_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/OpenPhoenixWeaponPreferencMenuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Phoenix/Menu/OpenPreferencProcedure"
+    },
+    {
+      "name": "MWeaponMode",
+      "type": "procedure",
+      "sortid": 78,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "m_weapon_mode",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thelegendoffivehopes/procedures/MWeaponModeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Keybinds/Procedures"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "PhoenixCamo",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0.0"
+    },
+    {
+      "name": "PhoenixKwamyHide",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
+    },
+    {
+      "name": "PhoenixSuit",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": "PhenyKurat"
+    },
+    {
+      "name": "PhoenixWeapon",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "1.0"
+    },
+    {
+      "name": "WeyerOpen",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "true"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:forge:phoenix_tooltip": [
+      "CUSTOM:ActivePhoenixMiraculous",
+      "CUSTOM:PhoenixCamo",
+      "CUSTOM:PhoenixWeapon1",
+      "CUSTOM:PhoenixWeapon2",
+      "CUSTOM:PhoenixWeapon3",
+      "CUSTOM:PhoenixWeapon4"
+    ],
+    "ITEMS:forge:egypt_guardian_tooltip": [],
+    "ITEMS:forge:phoenix_weapon": [
+      "CUSTOM:PhoenixWeapon1",
+      "CUSTOM:PhoenixWeapon2",
+      "CUSTOM:PhoenixWeapon3",
+      "CUSTOM:PhoenixWeapon4"
+    ],
+    "ITEMS:forge:cobra_tooltip": []
+  },
+  "language_map": {
+    "en_us": {
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.label_camo": "Camo",
+      "item.thelegendoffivehopes.pherolo_boots": "Boots Pherolo",
+      "item.thelegendoffivehopes.delaks_dele_s_6_leggings": "Leggings Delaks Dele S6",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_kellamuler": "KellaMuler",
+      "item.thelegendoffivehopes.delaks_dele_chestplate": "Chestplate Delaks Dele",
+      "item.thelegendoffivehopes.phenyla_helmet": "Helmet Phenyla",
+      "item.thelegendoffivehopes.delaks_dele_s_6_chestplate": "Chestplate Delaks Dele S6",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_lecrade": "Lecrade",
+      "item.thelegendoffivehopes.pherolo_helmet": "Helmet Pherolo",
+      "key.thelegendoffivehopes.detransformation": "Detransformation",
+      "item.thelegendoffivehopes.fenix_lord_helmet": "Helmet FenixLord",
+      "item.thelegendoffivehopes.remantua_leggings": "Leggings Remantua",
+      "item.thelegendoffivehopes.phen_di_care_chestplate": "Chestplate PhenDiCare",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_enter": "Enter",
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.label_sounds": "Sounds",
+      "item.thelegendoffivehopes.phoenix_camo": "Phoenix Miraculous",
+      "gui.thelegendoffivehopes.phoenix_weapon_preferenc_menu.button_back": "Back",
+      "item.thelegendoffivehopes.phen_di_care_boots": "Boots PhenDiCare",
+      "item.thelegendoffivehopes.delaks_dele_leggings": "Leggings Delaks Dele",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_missphenura": "MissPhenura",
+      "item.thelegendoffivehopes.kella_mulerta_chestplate": "Chestplate KellaMulerta",
+      "item.thelegendoffivehopes.fenix_lord_leggings": "Leggings FenixLord",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_montua": "Montua",
+      "item.thelegendoffivehopes.lecrademontua_leggings": "Leggings Lecrademontua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_delaks_s6": "Delaks S6",
+      "entity.thelegendoffivehopes.phoenix_glow_orb": "Phoenix Glow Orb",
+      "item.thelegendoffivehopes.lady_pyrus_chestplate": "Chestplate LadyPyrus",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_remantua": "Remantua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_ta": "ta",
+      "item.thelegendoffivehopes.pherolo_leggings": "Leggings Pherolo",
+      "item.thelegendoffivehopes.phoenix_weapon_4": "Phoenix Weapon ",
+      "item.thelegendoffivehopes.remantua_chestplate": "Chestplate Remantua",
+      "item.thelegendoffivehopes.phoenix_weapon_2": "Phoenix Weapon ",
+      "item.thelegendoffivehopes.phoenix_weapon_3": "Phoenix Weapon ",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter": "made by TheHunter",
+      "item.thelegendoffivehopes.phoenix_weapon_1": "Phoenix Weapon ",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_phendicare": "PhenDiCare",
+      "item.thelegendoffivehopes.phenyla_chestplate": "Chestplate Phenyla",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.label_suits": "Suits",
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.button_back": "Back",
+      "item.thelegendoffivehopes.miss_phenura_chestplate": "Chestplate MissPhenura",
+      "item.thelegendoffivehopes.active_phoenix_miraculous": "Active Phoenix Miraculous",
+      "item.thelegendoffivehopes.miss_phenura_boots": "Boots MissPhenura",
+      "item.thelegendoffivehopes.lady_pyrus_boots": "Boots LadyPyrus",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.name": "name",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.label_sounds": "Sounds",
+      "item.thelegendoffivehopes.delaks_dele_boots": "Boots Delaks Dele",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_guardians": "Guardians:",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_koliksbro1": "made by koliksbro",
+      "item.thelegendoffivehopes.phenyla_leggings": "Leggings Phenyla",
+      "item.thelegendoffivehopes.fenix_lord_chestplate": "Chestplate FenixLord",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_koliksbro2": "made by koliksbro",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.label_weapon": "Weapon",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_fenixlord": "FenixLord",
+      "item.thelegendoffivehopes.phoenix_glow_orb_spawn_egg": "Phoenix Glow Orb Spawn Egg",
+      "item.thelegendoffivehopes.lecrademontua_boots": "Boots Lecrademontua",
+      "item.thelegendoffivehopes.delaks_dele_s_6_boots": "Boots Delaks Dele S6",
+      "item.thelegendoffivehopes.kella_mulerta_leggings": "Leggings KellaMulerta",
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.label_weapon": "Weapon",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_pherolo": "Pherolo",
+      "item.thelegendoffivehopes.peny_kurat_chestplate": "Chestplate Peny Kurat",
+      "item.thelegendoffivehopes.peny_kurat_helmet": "Helmet Peny Kurat",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_phenyla": "Phenyla",
+      "item.thelegendoffivehopes.delaks_dele_s_6_helmet": "Helmet Delaks Dele S6",
+      "item.thelegendoffivehopes.miss_phenura_helmet": "Helmet MissPhenura",
+      "item.thelegendoffivehopes.peny_kurat_leggings": "Leggings Peny Kurat",
+      "item.thelegendoffivehopes.phen_di_care_helmet": "Helmet PhenDiCare",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_delaksdele": "DelaksDele",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter5": "made by TheHunter",
+      "item.thelegendoffivehopes.lecrademontua_helmet": "Helmet Lecrademontua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter1": "made by TheHunter",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter2": "made by TheHunter",
+      "item.thelegendoffivehopes.phen_di_care_leggings": "Leggings PhenDiCare",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter3": "made by TheHunter",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_thehunter4": "made by TheHunter",
+      "item.thelegendoffivehopes.lemonsua_boots": "Boots Lemonsua",
+      "item.thelegendoffivehopes.lady_pyrus_leggings": "Leggings LadyPyrus",
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.label_suits": "Suits",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.label_particle": "Particle",
+      "item.thelegendoffivehopes.kella_mulerta_helmet": "Helmet KellaMulerta",
+      "item_group.thelegendoffivehopes.egypt_miraculous_addon": "Egypt Miraculous Addon",
+      "item.thelegendoffivehopes.remantua_helmet": "Helmet Remantua",
+      "item.thelegendoffivehopes.fenix_lord_boots": "Boots FenixLord",
+      "item.thelegendoffivehopes.delaks_dele_helmet": "Helmet Delaks Dele",
+      "item.thelegendoffivehopes.pherolo_chestplate": "Chestplate Pherolo",
+      "item.thelegendoffivehopes.lecrademontua_chestplate": "Chestplate Lecrademontua",
+      "item.thelegendoffivehopes.phoenyck_spawn_egg": "Phoenyck Spawn Egg",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.button_back": "Back",
+      "item.thelegendoffivehopes.miss_phenura_leggings": "Leggings MissPhenura",
+      "item.thelegendoffivehopes.lemonsua_chestplate": "Chestplate Lemonsua",
+      "item.thelegendoffivehopes.kella_mulerta_boots": "Boots KellaMulerta",
+      "item.thelegendoffivehopes.remantua_boots": "Boots Remantua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_lemonsua": "Lemonsua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_ladypyrus": "LadyPyrus",
+      "key.thelegendoffivehopes.kwamy_hide": "Kwamy Hide",
+      "item.thelegendoffivehopes.lemonsua_leggings": "Leggings Lemonsua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.label_phenykurat": "PhenyKurat",
+      "key.thelegendoffivehopes.weapon_mode": "Weapon Mode",
+      "key.thelegendoffivehopes.action_2": "Action 2",
+      "item.thelegendoffivehopes.lemonsua_helmet": "Helmet Lemonsua",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.button_back": "Back",
+      "gui.thelegendoffivehopes.phoenix_suits_preferenc_menu.tooltip_made_by_koliksbro": "made by koliksbro",
+      "key.thelegendoffivehopes.action_1": "Action 1",
+      "item.thelegendoffivehopes.peny_kurat_boots": "Boots Peny Kurat",
+      "entity.thelegendoffivehopes.phoenyck": "Phoenyck",
+      "item.thelegendoffivehopes.phenyla_boots": "Boots Phenyla",
+      "gui.thelegendoffivehopes.phoenix_preferenc_menu.label_camo": "Camo",
+      "item.thelegendoffivehopes.lady_pyrus_helmet": "Helmet LadyPyrus",
+      "curios.identifier.phoenix_miraculous_slot": "Phoenix Miraculous Slot",
+      "gui.thelegendoffivehopes.pheonix_camo_preferenc_menu.label_particle": "Particle"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Phoenix",
+        "children": [
+          {
+            "name": "Miraculous",
+            "children": []
+          },
+          {
+            "name": "Menu",
+            "children": [
+              {
+                "name": "OpenPreferencProcedure",
+                "children": []
+              },
+              {
+                "name": "GiveVariablesProcedures",
+                "children": [
+                  {
+                    "name": "Camo",
+                    "children": []
+                  },
+                  {
+                    "name": "Suits",
+                    "children": []
+                  },
+                  {
+                    "name": "Weapon",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Kwamy",
+            "children": []
+          },
+          {
+            "name": "Suits",
+            "children": [
+              {
+                "name": "Procedures",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Transformation",
+            "children": []
+          },
+          {
+            "name": "Weapon",
+            "children": []
+          },
+          {
+            "name": "Particles",
+            "children": []
+          },
+          {
+            "name": "Box",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Guardian",
+        "children": []
+      },
+      {
+        "name": "Cobra",
+        "children": [
+          {
+            "name": "Miraculous",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Keybinds",
+        "children": [
+          {
+            "name": "Procedures",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "thelegendoffivehopes",
+    "modName": "TheLegendOfFiveHopes",
+    "version": "1.0.0",
+    "author": "Admin, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "kleidersplayerrenderer",
+      "curios_api",
+      "geckolib"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.thelegendoffivehopes"
+  },
+  "mcreatorVersion": 202400118518
+}

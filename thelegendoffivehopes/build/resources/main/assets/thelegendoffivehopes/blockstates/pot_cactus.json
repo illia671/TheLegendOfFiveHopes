@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:custom/pot_cactus_particle"
+    },
+    "facing=east": {
+      "model": "illiasaddon:custom/pot_cactus_particle",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:custom/pot_cactus_particle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:custom/pot_cactus_particle",
+      "y": 270
+    }
+  }
+}

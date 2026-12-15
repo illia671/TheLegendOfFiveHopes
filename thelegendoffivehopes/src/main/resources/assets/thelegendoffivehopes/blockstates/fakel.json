@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:block/fakel"
+    },
+    "facing=east": {
+      "model": "illiasaddon:block/fakel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:block/fakel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:block/fakel",
+      "y": 270
+    }
+  }
+}

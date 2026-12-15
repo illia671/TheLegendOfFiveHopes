@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "egyptian_pouch"
+      },
+      "name": "default"
+    }
+  }
+}

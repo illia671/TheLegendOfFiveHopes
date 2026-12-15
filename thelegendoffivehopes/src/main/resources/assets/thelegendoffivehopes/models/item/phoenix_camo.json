@@ -1,0 +1,69 @@
+{
+  "parent": "thelegendoffivehopes:custom/notactive_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehopes:block/notactive_phoenix_miraculous",
+    "particle": "thelegendoffivehopes:item/notactivephoenixmiraculous"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 0
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_0"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 1
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_1"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 2
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_2"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 3
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_3"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 4
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_4"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 5
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_5"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 6
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_6"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 7
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_7"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 8
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_8"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehopes:phoenix_camo_phoenix_camo": 9
+      },
+      "model": "thelegendoffivehopes:item/phoenix_camo_9"
+    }
+  ]
+}

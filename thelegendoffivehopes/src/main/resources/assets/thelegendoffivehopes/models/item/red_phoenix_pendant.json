@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/phoenixmiraculous_red",
+  "textures": {
+    "12": "illiasaddon:block/ghonix_miraculous_red",
+    "particle": "illiasaddon:item/phoenixred"
+  }
+}

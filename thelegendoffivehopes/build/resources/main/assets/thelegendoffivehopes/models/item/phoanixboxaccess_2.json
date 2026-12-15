@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/phoenix_boxaccess4",
+  "textures": {
+    "0": "illiasaddon:block/boxaccess2",
+    "particle": "illiasaddon:item/phoenixboxaccess4"
+  }
+}

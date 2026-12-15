@@ -1,0 +1,105 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "texture_size": [
+    128,
+    128
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        -3.25,
+        -1.25
+      ],
+      "scale": [
+        0.236328125,
+        0.2890625,
+        0.244140625
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        -3.25,
+        -1.25
+      ],
+      "scale": [
+        0.236328125,
+        0.2890625,
+        0.244140625
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        40.25,
+        0
+      ],
+      "translation": [
+        1.75,
+        0.25,
+        -1.25
+      ],
+      "scale": [
+        0.236328125,
+        0.2890625,
+        0.244140625
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        40.25,
+        0
+      ],
+      "translation": [
+        1.75,
+        0.25,
+        -1.25
+      ],
+      "scale": [
+        0.236328125,
+        0.2890625,
+        0.244140625
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -46,
+        -60.16,
+        -48.84
+      ],
+      "translation": [
+        -3.25,
+        -8.5,
+        -1.25
+      ],
+      "scale": [
+        0.384765625,
+        0.408203125,
+        0.3984375
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        40.25,
+        0
+      ],
+      "translation": [
+        1.75,
+        0.25,
+        -1.25
+      ],
+      "scale": [
+        0.236328125,
+        0.2890625,
+        0.244140625
+      ]
+    }
+  },
+  "textures": {
+    "particle": "item/pot_cactus"
+  }
+}

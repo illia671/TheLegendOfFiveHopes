@@ -1,0 +1,6 @@
+{
+  "parent": "illiasaddon:displaysettings/plant_pot",
+  "textures": {
+    "particle": "illiasaddon:block/plant_pot"
+  }
+}

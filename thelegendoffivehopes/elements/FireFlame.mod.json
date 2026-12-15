@@ -1,0 +1,21 @@
+{
+  "_fv": 60,
+  "_type": "particle",
+  "definition": {
+    "texture": "phoenixflamepower.png",
+    "animate": true,
+    "frameDuration": 1,
+    "width": 0.5,
+    "height": 0.5,
+    "scale": 0.8,
+    "speedFactor": 1.0,
+    "gravity": -0.5,
+    "maxAge": 28,
+    "maxAgeDiff": 0,
+    "angularVelocity": 0.5,
+    "angularAcceleration": 0.5,
+    "canCollide": true,
+    "alwaysShow": false,
+    "renderType": "TRANSLUCENT"
+  }
+}

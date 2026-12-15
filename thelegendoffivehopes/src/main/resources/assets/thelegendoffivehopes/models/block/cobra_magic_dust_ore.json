@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "illiasaddon:block/essetiancobra",
+    "up": "illiasaddon:block/essetiancobra",
+    "north": "illiasaddon:block/essetiancobra",
+    "east": "illiasaddon:block/essetiancobra",
+    "south": "illiasaddon:block/essetiancobra",
+    "west": "illiasaddon:block/essetiancobra",
+    "particle": "illiasaddon:block/essetiancobra"
+  },
+  "render_type": "solid"
+}

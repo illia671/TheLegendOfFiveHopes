@@ -1,0 +1,9 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "X",
+    "keyBindingName": "Action 1",
+    "keyBindingCategoryKey": "misc"
+  }
+}

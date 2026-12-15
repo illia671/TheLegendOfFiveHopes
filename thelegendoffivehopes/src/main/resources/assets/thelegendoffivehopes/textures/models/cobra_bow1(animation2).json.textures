@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "cobra_weapon1animation2"
+      },
+      "name": "default"
+    }
+  }
+}

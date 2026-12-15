@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/brokenphoenixmiraculous",
+  "textures": {
+    "2": "illiasaddon:block/broken_ghonix_miraculous",
+    "particle": "illiasaddon:item/phoenixbroken"
+  }
+}

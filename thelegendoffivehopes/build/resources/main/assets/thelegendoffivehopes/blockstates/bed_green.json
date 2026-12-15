@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:block/bed_green"
+    },
+    "facing=east": {
+      "model": "illiasaddon:block/bed_green",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:block/bed_green",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:block/bed_green",
+      "y": 270
+    }
+  }
+}

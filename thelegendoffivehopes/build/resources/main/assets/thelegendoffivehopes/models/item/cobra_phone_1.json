@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/cobra_phone2",
+  "textures": {
+    "0": "illiasaddon:block/cobra_phone2",
+    "particle": "illiasaddon:item/cobra_phone2"
+  }
+}

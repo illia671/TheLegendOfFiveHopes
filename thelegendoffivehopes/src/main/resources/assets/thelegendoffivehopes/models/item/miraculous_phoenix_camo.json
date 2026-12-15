@@ -1,0 +1,75 @@
+{
+  "parent": "illiasaddon:custom/phoenixmiraculous_orrange",
+  "textures": {
+    "3": "illiasaddon:block/ghonix_miraculous_orrange",
+    "particle": "illiasaddon:item/phoenixorrange"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 0
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 1
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 2
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_2"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 3
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_3"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 4
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_4"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 5
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_5"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 6
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_6"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 7
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_7"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 8
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_8"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 9
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_9"
+    },
+    {
+      "predicate": {
+        "illiasaddon:miraculous_phoenix_camo_camo_phoenix": 10
+      },
+      "model": "illiasaddon:item/miraculous_phoenix_camo_10"
+    }
+  ]
+}

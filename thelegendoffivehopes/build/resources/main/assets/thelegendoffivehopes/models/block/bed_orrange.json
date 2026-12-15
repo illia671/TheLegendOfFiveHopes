@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/bedorrange",
+  "textures": {
+    "all": "illiasaddon:block/bedorrange",
+    "particle": "illiasaddon:block/bedorrange",
+    "0": "illiasaddon:block/bedorrange"
+  },
+  "render_type": "cutout_mipped"
+}

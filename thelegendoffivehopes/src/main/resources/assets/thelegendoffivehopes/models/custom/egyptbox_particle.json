@@ -1,0 +1,7 @@
+
+{
+  "parent": "illiasaddon:displaysettings/miraculousboxegypt",
+  "textures": {
+    "particle": "illiasaddon:block/miraculousboxegypt"
+  }
+}

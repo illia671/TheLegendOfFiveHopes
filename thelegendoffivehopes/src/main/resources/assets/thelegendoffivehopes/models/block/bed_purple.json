@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/bedpurple",
+  "textures": {
+    "all": "illiasaddon:block/bedpurple",
+    "particle": "illiasaddon:block/bedpurple",
+    "0": "illiasaddon:block/bedpurple"
+  },
+  "render_type": "cutout_mipped"
+}

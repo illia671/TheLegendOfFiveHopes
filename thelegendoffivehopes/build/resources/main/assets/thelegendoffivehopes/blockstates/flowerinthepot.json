@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:block/flowerinthepot"
+    },
+    "facing=east": {
+      "model": "illiasaddon:block/flowerinthepot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:block/flowerinthepot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:block/flowerinthepot",
+      "y": 270
+    }
+  }
+}

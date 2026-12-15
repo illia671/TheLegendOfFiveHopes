@@ -1,0 +1,33 @@
+{
+  "parent": "illiasaddon:custom/cobra_bow2",
+  "textures": {
+    "1": "illiasaddon:block/cobra_bow2",
+    "particle": "illiasaddon:item/cobrabow2"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:cobra_bow_2_pulling": 0
+      },
+      "model": "illiasaddon:item/cobra_bow_2_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_bow_2_pulling": 1
+      },
+      "model": "illiasaddon:item/cobra_bow_2_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_bow_2_pulling": 2
+      },
+      "model": "illiasaddon:item/cobra_bow_2_2"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_bow_2_pulling": 3
+      },
+      "model": "illiasaddon:item/cobra_bow_2_3"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": "false",
+  "values": [
+    "minecraft:air",
+    "thelegendoffivehopes:active_phoenix_miraculous",
+    "thelegendoffivehopes:phoenix_camo"
+  ]
+}

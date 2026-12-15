@@ -1,0 +1,142 @@
+
+/*
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
+package net.mcreator.thelegendoffivehopes.init;
+
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.client.event.EntityRenderersEvent;
+import net.minecraftforge.api.distmarker.Dist;
+
+import net.mcreator.thelegendoffivehopes.client.model.Modelsteeve;
+import net.mcreator.thelegendoffivehopes.client.model.Modelphoanixguardian3;
+import net.mcreator.thelegendoffivehopes.client.model.Modelphoanixguardian2;
+import net.mcreator.thelegendoffivehopes.client.model.Modelphoanixguardian1;
+import net.mcreator.thelegendoffivehopes.client.model.Modelnaganiyas6;
+import net.mcreator.thelegendoffivehopes.client.model.Modelnaganiya;
+import net.mcreator.thelegendoffivehopes.client.model.Modelmiraculousphonix3;
+import net.mcreator.thelegendoffivehopes.client.model.Modelmiraculousphonix1;
+import net.mcreator.thelegendoffivehopes.client.model.Modelmiraculousphonix;
+import net.mcreator.thelegendoffivehopes.client.model.Modelguardianform;
+import net.mcreator.thelegendoffivehopes.client.model.Modelfiresuit4;
+import net.mcreator.thelegendoffivehopes.client.model.Modelfiresuit3;
+import net.mcreator.thelegendoffivehopes.client.model.Modelfiresuit2;
+import net.mcreator.thelegendoffivehopes.client.model.Modelfiresuit1;
+import net.mcreator.thelegendoffivehopes.client.model.Modelegypt_ribbone;
+import net.mcreator.thelegendoffivehopes.client.model.Modelbase;
+import net.mcreator.thelegendoffivehopes.client.model.ModelSsenzoro;
+import net.mcreator.thelegendoffivehopes.client.model.ModelSondra;
+import net.mcreator.thelegendoffivehopes.client.model.ModelSerpenTodo;
+import net.mcreator.thelegendoffivehopes.client.model.ModelRemantua;
+import net.mcreator.thelegendoffivehopes.client.model.ModelPiraitBan;
+import net.mcreator.thelegendoffivehopes.client.model.ModelPhoenixMiraculousEqupit;
+import net.mcreator.thelegendoffivehopes.client.model.ModelPherolo;
+import net.mcreator.thelegendoffivehopes.client.model.ModelPhenyla;
+import net.mcreator.thelegendoffivehopes.client.model.ModelPhenDiCare;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMrSomeone;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMrCobra;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMissPhenura;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousS6Under;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousS6;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitPhoanix;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraUpSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraUpS6;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraUp;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraLeftSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraLeftS6;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraLeft;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraDefaultSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraDefaultS6;
+import net.mcreator.thelegendoffivehopes.client.model.ModelMiraculousEqupitCobraDefault;
+import net.mcreator.thelegendoffivehopes.client.model.ModelLemonsua;
+import net.mcreator.thelegendoffivehopes.client.model.ModelLecrademontua;
+import net.mcreator.thelegendoffivehopes.client.model.ModelLadyPyrus;
+import net.mcreator.thelegendoffivehopes.client.model.ModelKellaMulerta;
+import net.mcreator.thelegendoffivehopes.client.model.ModelIllia;
+import net.mcreator.thelegendoffivehopes.client.model.ModelHunturro;
+import net.mcreator.thelegendoffivehopes.client.model.ModelHemando;
+import net.mcreator.thelegendoffivehopes.client.model.ModelGuardianSenseiClothes;
+import net.mcreator.thelegendoffivehopes.client.model.ModelFenixLord;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEvelEmbressto;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackUpSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackUp;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackLeftSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackLeft;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackDefaultSlim;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEqupitCobraBlackDefault;
+import net.mcreator.thelegendoffivehopes.client.model.ModelEmbresto;
+import net.mcreator.thelegendoffivehopes.client.model.ModelDelaksDeleS6;
+import net.mcreator.thelegendoffivehopes.client.model.ModelDelaksDele;
+import net.mcreator.thelegendoffivehopes.client.model.ModelCustomModel;
+import net.mcreator.thelegendoffivehopes.client.model.ModelColomiya;
+import net.mcreator.thelegendoffivehopes.client.model.ModelCobraLord;
+
+@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = {Dist.CLIENT})
+public class ThelegendoffivehopesModModels {
+	@SubscribeEvent
+	public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
+		event.registerLayerDefinition(ModelEqupitCobraBlackDefault.LAYER_LOCATION, ModelEqupitCobraBlackDefault::createBodyLayer);
+		event.registerLayerDefinition(Modelmiraculousphonix3.LAYER_LOCATION, Modelmiraculousphonix3::createBodyLayer);
+		event.registerLayerDefinition(Modelfiresuit4.LAYER_LOCATION, Modelfiresuit4::createBodyLayer);
+		event.registerLayerDefinition(ModelEqupitCobraBlackDefaultSlim.LAYER_LOCATION, ModelEqupitCobraBlackDefaultSlim::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraDefaultS6.LAYER_LOCATION, ModelMiraculousEqupitCobraDefaultS6::createBodyLayer);
+		event.registerLayerDefinition(ModelLadyPyrus.LAYER_LOCATION, ModelLadyPyrus::createBodyLayer);
+		event.registerLayerDefinition(ModelDelaksDeleS6.LAYER_LOCATION, ModelDelaksDeleS6::createBodyLayer);
+		event.registerLayerDefinition(ModelEvelEmbressto.LAYER_LOCATION, ModelEvelEmbressto::createBodyLayer);
+		event.registerLayerDefinition(ModelSerpenTodo.LAYER_LOCATION, ModelSerpenTodo::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraDefaultSlim.LAYER_LOCATION, ModelMiraculousEqupitCobraDefaultSlim::createBodyLayer);
+		event.registerLayerDefinition(ModelColomiya.LAYER_LOCATION, ModelColomiya::createBodyLayer);
+		event.registerLayerDefinition(ModelHemando.LAYER_LOCATION, ModelHemando::createBodyLayer);
+		event.registerLayerDefinition(ModelDelaksDele.LAYER_LOCATION, ModelDelaksDele::createBodyLayer);
+		event.registerLayerDefinition(ModelLemonsua.LAYER_LOCATION, ModelLemonsua::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraUp.LAYER_LOCATION, ModelMiraculousEqupitCobraUp::createBodyLayer);
+		event.registerLayerDefinition(ModelKellaMulerta.LAYER_LOCATION, ModelKellaMulerta::createBodyLayer);
+		event.registerLayerDefinition(ModelCustomModel.LAYER_LOCATION, ModelCustomModel::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousS6Under.LAYER_LOCATION, ModelMiraculousS6Under::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraLeft.LAYER_LOCATION, ModelMiraculousEqupitCobraLeft::createBodyLayer);
+		event.registerLayerDefinition(Modelphoanixguardian3.LAYER_LOCATION, Modelphoanixguardian3::createBodyLayer);
+		event.registerLayerDefinition(ModelSondra.LAYER_LOCATION, ModelSondra::createBodyLayer);
+		event.registerLayerDefinition(Modelfiresuit1.LAYER_LOCATION, Modelfiresuit1::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitPhoanix.LAYER_LOCATION, ModelMiraculousEqupitPhoanix::createBodyLayer);
+		event.registerLayerDefinition(Modelmiraculousphonix1.LAYER_LOCATION, Modelmiraculousphonix1::createBodyLayer);
+		event.registerLayerDefinition(ModelEqupitCobraBlackLeft.LAYER_LOCATION, ModelEqupitCobraBlackLeft::createBodyLayer);
+		event.registerLayerDefinition(ModelIllia.LAYER_LOCATION, ModelIllia::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraLeftSlim.LAYER_LOCATION, ModelMiraculousEqupitCobraLeftSlim::createBodyLayer);
+		event.registerLayerDefinition(Modelguardianform.LAYER_LOCATION, Modelguardianform::createBodyLayer);
+		event.registerLayerDefinition(ModelSsenzoro.LAYER_LOCATION, ModelSsenzoro::createBodyLayer);
+		event.registerLayerDefinition(ModelPherolo.LAYER_LOCATION, ModelPherolo::createBodyLayer);
+		event.registerLayerDefinition(Modelphoanixguardian1.LAYER_LOCATION, Modelphoanixguardian1::createBodyLayer);
+		event.registerLayerDefinition(Modelbase.LAYER_LOCATION, Modelbase::createBodyLayer);
+		event.registerLayerDefinition(Modelfiresuit3.LAYER_LOCATION, Modelfiresuit3::createBodyLayer);
+		event.registerLayerDefinition(ModelLecrademontua.LAYER_LOCATION, ModelLecrademontua::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraUpS6.LAYER_LOCATION, ModelMiraculousEqupitCobraUpS6::createBodyLayer);
+		event.registerLayerDefinition(ModelPhenDiCare.LAYER_LOCATION, ModelPhenDiCare::createBodyLayer);
+		event.registerLayerDefinition(Modelnaganiya.LAYER_LOCATION, Modelnaganiya::createBodyLayer);
+		event.registerLayerDefinition(ModelEqupitCobraBlackLeftSlim.LAYER_LOCATION, ModelEqupitCobraBlackLeftSlim::createBodyLayer);
+		event.registerLayerDefinition(ModelPhenyla.LAYER_LOCATION, ModelPhenyla::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraDefault.LAYER_LOCATION, ModelMiraculousEqupitCobraDefault::createBodyLayer);
+		event.registerLayerDefinition(Modelmiraculousphonix.LAYER_LOCATION, Modelmiraculousphonix::createBodyLayer);
+		event.registerLayerDefinition(ModelCobraLord.LAYER_LOCATION, ModelCobraLord::createBodyLayer);
+		event.registerLayerDefinition(ModelMrCobra.LAYER_LOCATION, ModelMrCobra::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraLeftS6.LAYER_LOCATION, ModelMiraculousEqupitCobraLeftS6::createBodyLayer);
+		event.registerLayerDefinition(Modelsteeve.LAYER_LOCATION, Modelsteeve::createBodyLayer);
+		event.registerLayerDefinition(ModelEqupitCobraBlackUp.LAYER_LOCATION, ModelEqupitCobraBlackUp::createBodyLayer);
+		event.registerLayerDefinition(ModelEqupitCobraBlackUpSlim.LAYER_LOCATION, ModelEqupitCobraBlackUpSlim::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousS6.LAYER_LOCATION, ModelMiraculousS6::createBodyLayer);
+		event.registerLayerDefinition(ModelEmbresto.LAYER_LOCATION, ModelEmbresto::createBodyLayer);
+		event.registerLayerDefinition(ModelFenixLord.LAYER_LOCATION, ModelFenixLord::createBodyLayer);
+		event.registerLayerDefinition(ModelMiraculousEqupitCobraUpSlim.LAYER_LOCATION, ModelMiraculousEqupitCobraUpSlim::createBodyLayer);
+		event.registerLayerDefinition(ModelPiraitBan.LAYER_LOCATION, ModelPiraitBan::createBodyLayer);
+		event.registerLayerDefinition(ModelHunturro.LAYER_LOCATION, ModelHunturro::createBodyLayer);
+		event.registerLayerDefinition(ModelMissPhenura.LAYER_LOCATION, ModelMissPhenura::createBodyLayer);
+		event.registerLayerDefinition(ModelPhoenixMiraculousEqupit.LAYER_LOCATION, ModelPhoenixMiraculousEqupit::createBodyLayer);
+		event.registerLayerDefinition(ModelGuardianSenseiClothes.LAYER_LOCATION, ModelGuardianSenseiClothes::createBodyLayer);
+		event.registerLayerDefinition(Modelphoanixguardian2.LAYER_LOCATION, Modelphoanixguardian2::createBodyLayer);
+		event.registerLayerDefinition(Modelnaganiyas6.LAYER_LOCATION, Modelnaganiyas6::createBodyLayer);
+		event.registerLayerDefinition(Modelegypt_ribbone.LAYER_LOCATION, Modelegypt_ribbone::createBodyLayer);
+		event.registerLayerDefinition(ModelRemantua.LAYER_LOCATION, ModelRemantua::createBodyLayer);
+		event.registerLayerDefinition(Modelfiresuit2.LAYER_LOCATION, Modelfiresuit2::createBodyLayer);
+		event.registerLayerDefinition(ModelMrSomeone.LAYER_LOCATION, ModelMrSomeone::createBodyLayer);
+	}
+}

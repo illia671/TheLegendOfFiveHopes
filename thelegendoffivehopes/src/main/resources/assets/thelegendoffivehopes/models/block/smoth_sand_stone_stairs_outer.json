@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "illiasaddon:block/sandstonepng",
+    "top": "illiasaddon:block/sandstonepng",
+    "side": "illiasaddon:block/sandstonepng"
+  },
+  "render_type": "solid"
+}

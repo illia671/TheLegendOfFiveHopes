@@ -1,0 +1,180 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenix_menu.png",
+          "use1Xscale": true,
+          "x": 136,
+          "y": 32
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button1",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "OpenPhoenixPreferencCamoMenu"
+          },
+          "x": 183,
+          "y": 39
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button11",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "OpenPhoenixSuitsPreferencMenu"
+          },
+          "x": 183,
+          "y": 65
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button12",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "onClick": {
+            "name": "OpenPhoenixWeaponPreferencMenu"
+          },
+          "x": 183,
+          "y": 91
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button13",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "x": 183,
+          "y": 119
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fox_button14",
+          "image": "fox_button1.png",
+          "hoveredImage": "fox_button2.png",
+          "x": 182,
+          "y": 146
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenGeneralEgyptMenu"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 188,
+          "y": 178
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_camo",
+          "text": {
+            "fixedValue": "Camo"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 202,
+          "y": 44
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_suits",
+          "text": {
+            "fixedValue": "Suits"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 200,
+          "y": 70
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_weapon",
+          "text": {
+            "fixedValue": "Weapon"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 198,
+          "y": 96
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_particle",
+          "text": {
+            "fixedValue": "Particle"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 193,
+          "y": 124
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_sounds",
+          "text": {
+            "fixedValue": "Sounds"
+          },
+          "color": {
+            "value": -4248576,
+            "falpha": 0.0
+          },
+          "x": 197,
+          "y": 150
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

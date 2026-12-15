@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/phoenix_phone4",
+  "textures": {
+    "0": "illiasaddon:block/phoenphoenix4",
+    "particle": "illiasaddon:item/phoenixweaponphone4"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "thelegendoffivehope:custom/durck_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehope:block/durck_phoenix_miraculous",
+    "particle": "thelegendoffivehope:item/notactivephoenixmiraculous"
+  }
+}

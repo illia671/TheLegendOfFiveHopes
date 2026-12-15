@@ -1,0 +1,9 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "illiasaddon:block/sandtwobricks",
+    "top": "illiasaddon:block/sandtwobricks",
+    "side": "illiasaddon:block/sandtwobricks"
+  },
+  "render_type": "solid"
+}

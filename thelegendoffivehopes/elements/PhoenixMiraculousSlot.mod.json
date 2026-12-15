@@ -1,0 +1,9 @@
+{
+  "_fv": 60,
+  "_type": "curiosslot",
+  "definition": {
+    "texture": "phoenixbuble.png",
+    "name": "Phoenix Miraculous Slot",
+    "amount": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "illiasaddon:custom/cobra_bow1_animation3",
+  "textures": {
+    "0": "illiasaddon:block/cobra_weapon1animation3",
+    "missing": "illiasaddon:block/cobra_weapon1animation3",
+    "particle": "illiasaddon:item/cobrabow1"
+  }
+}

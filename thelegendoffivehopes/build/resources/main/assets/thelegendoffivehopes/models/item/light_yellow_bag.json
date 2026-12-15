@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/lightyellowbag",
+  "textures": {
+    "0": "illiasaddon:block/lightyellowbag",
+    "particle": "illiasaddon:item/lightyellowbag"
+  }
+}

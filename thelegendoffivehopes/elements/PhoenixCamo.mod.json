@@ -1,0 +1,221 @@
+{
+  "_fv": 60,
+  "_type": "curiosbauble",
+  "definition": {
+    "renderType": 1,
+    "texture": "notactivephoenixmiraculous",
+    "customModelName": "notactive_phoenix_miraculous:default",
+    "name": "Phoenix Miraculous",
+    "rarity": "COMMON",
+    "slotType": "PhoenixMiraculousSlot",
+    "baubleModel": "Default",
+    "baubleModelTexture": "",
+    "creativeTab": {
+      "value": "No creative tab entry"
+    },
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 0,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "addSlot": false,
+    "damageVsEntity": 0.0,
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "hasGlow": false,
+    "customProperties": {
+      "phoenix_camo": {
+        "name": "PhoenixCamoZnachieniieSvoistva"
+      }
+    },
+    "states": [
+      {
+        "renderType": 1,
+        "texture": "orrange_phoenix_miraculous",
+        "customModelName": "fire_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "water_phoenix_miraculous",
+        "customModelName": "water_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 1.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "air_phoenix_miraculous",
+        "customModelName": "orrange_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 2.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "fire_phoenix_miraculous",
+        "customModelName": "air_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 3.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "sun_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 4.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "nature_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 5.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "durck_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 6.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "egypteye_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 7.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "dust_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 8.0
+          }
+        ]
+      },
+      {
+        "renderType": 1,
+        "texture": "notactivephoenixmiraculous",
+        "customModelName": "happy_phoenix_miraculous:default",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:phoenix_camo",
+              "type": "number"
+            },
+            "value": 9.0
+          }
+        ]
+      }
+    ],
+    "guiBoundTo": "<NONE>",
+    "inventorySize": 9,
+    "inventoryStackSize": 64,
+    "slotAmount": 1,
+    "isFood": false,
+    "friendlyPigs": false,
+    "enderMask": false,
+    "rotateModel": false,
+    "translateModel": false,
+    "nutritionalValue": 4,
+    "saturation": 0.3,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "hasModel": false,
+    "animation": "none"
+  }
+}

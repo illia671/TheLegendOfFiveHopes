@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/lanternyellow",
+  "textures": {
+    "all": "illiasaddon:block/lanternyellow",
+    "particle": "illiasaddon:block/lanternyellow",
+    "0": "illiasaddon:block/lanternyellow"
+  },
+  "render_type": "cutout_mipped"
+}

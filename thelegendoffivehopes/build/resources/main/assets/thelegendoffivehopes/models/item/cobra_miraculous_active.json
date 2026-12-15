@@ -1,0 +1,15 @@
+{
+  "parent": "illiasaddon:custom/cobramiraculous",
+  "textures": {
+    "0": "illiasaddon:block/cobramiraculous",
+    "particle": "illiasaddon:item/cobrabuble"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:cobra_miraculous_active_s6": 1
+      },
+      "model": "illiasaddon:item/cobra_miraculous_active_0"
+    }
+  ]
+}

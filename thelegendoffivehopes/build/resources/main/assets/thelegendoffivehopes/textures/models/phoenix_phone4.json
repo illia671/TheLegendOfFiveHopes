@@ -1,0 +1,88 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "PhoenPhoenix3",
+		"particle": "PhoenPhoenix4"
+	},
+	"elements": [
+		{
+			"from": [6, -0.04, 0],
+			"to": [10, -0.04, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 0]},
+			"faces": {
+				"north": {"uv": [4, 4, 5, 4], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 4], "texture": "#0"},
+				"south": {"uv": [9, 4, 10, 4], "texture": "#0"},
+				"west": {"uv": [5, 4, 9, 4], "texture": "#0"},
+				"up": {"uv": [5, 4, 4, 0], "texture": "#0"},
+				"down": {"uv": [5, 0, 4, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 7],
+			"to": [11, 8, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 7]},
+			"faces": {
+				"north": {"uv": [0, 2.5, 1.5, 4.5], "texture": "#0"},
+				"east": {"uv": [0, 2.5, 0, 4.5], "texture": "#0"},
+				"south": {"uv": [1.5, 2.5, 0, 4.5], "texture": "#0"},
+				"west": {"uv": [1.5, 2.5, 1.5, 4.5], "texture": "#0"},
+				"up": {"uv": [1.5, 2.5, 0, 2.5], "texture": "#0"},
+				"down": {"uv": [3, 2.5, 1.5, 2.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-110.72, 0.49, 178.85],
+			"translation": [0, 5, 3.5],
+			"scale": [0.5625, 0.51758, 0.55859]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-110.72, 0.49, 178.85],
+			"translation": [0, 5, 3.5],
+			"scale": [0.5625, 0.51758, 0.55859]
+		},
+		"firstperson_righthand": {
+			"rotation": [-177.32, 31.28, 177.51],
+			"translation": [0, 9.25, 1.5],
+			"scale": [0.91797, 0.84375, 1.15234]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-177.32, 31.28, 177.51],
+			"translation": [0, 9.25, 1.5],
+			"scale": [0.91797, 0.84375, 1.15234]
+		},
+		"ground": {
+			"translation": [0, 5.75, 0]
+		},
+		"gui": {
+			"rotation": [-163.28, -39.22, -179.21],
+			"translation": [-2.5, 7, 1.5],
+			"scale": [1.63477, 1.49023, 1.60742]
+		},
+		"head": {
+			"rotation": [-90.25, 0, -12],
+			"translation": [0, 7, 1.25],
+			"scale": [0.5625, 1, 0.55859]
+		}
+	},
+	"groups": [
+		{
+			"name": "bone",
+			"origin": [8, 0, -1],
+			"color": 0,
+			"children": [
+				{
+					"name": "pirl5",
+					"origin": [8, 0, 0],
+					"color": 0,
+					"children": [0]
+				},
+				1
+			]
+		}
+	]
+}

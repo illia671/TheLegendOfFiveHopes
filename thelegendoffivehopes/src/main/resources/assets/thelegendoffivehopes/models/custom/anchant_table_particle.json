@@ -1,0 +1,6 @@
+{
+  "parent": "illiasaddon:displaysettings/anchanttableegypt",
+  "textures": {
+    "particle": "illiasaddon:block/alchemytabletestegypt"
+  }
+}

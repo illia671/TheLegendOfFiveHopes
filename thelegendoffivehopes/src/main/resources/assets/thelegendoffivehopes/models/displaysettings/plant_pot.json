@@ -1,0 +1,102 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "texture_size": [
+    128,
+    128
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        -3.5,
+        -1
+      ],
+      "scale": [
+        0.310546875,
+        0.326171875,
+        0.302734375
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        -3.5,
+        -1
+      ],
+      "scale": [
+        0.310546875,
+        0.326171875,
+        0.302734375
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -174.75,
+        74,
+        -180
+      ],
+      "translation": [
+        0,
+        1.75,
+        -1
+      ],
+      "scale": [
+        0.2890625,
+        0.326171875,
+        0.302734375
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -174.75,
+        74,
+        -180
+      ],
+      "translation": [
+        0,
+        1.75,
+        -1
+      ],
+      "scale": [
+        0.2890625,
+        0.326171875,
+        0.302734375
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.43359375,
+        0.435546875,
+        0.412109375
+      ]
+    },
+    "gui": {
+      "rotation": [
+        26.09,
+        32.26,
+        -19.55
+      ],
+      "translation": [
+        -2.25,
+        -7.25,
+        0
+      ],
+      "scale": [
+        0.6640625,
+        0.630859375,
+        0.6640625
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        -11,
+        0
+      ]
+    }
+  },
+  "textures": {
+    "particle": "item/texture"
+  }
+}

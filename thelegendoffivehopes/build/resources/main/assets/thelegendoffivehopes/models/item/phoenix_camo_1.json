@@ -1,0 +1,7 @@
+{
+  "parent": "thelegendoffivehopes:custom/water_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehopes:block/water_phoenix_miraculous",
+    "particle": "thelegendoffivehopes:item/water_phoenix_miraculous"
+  }
+}

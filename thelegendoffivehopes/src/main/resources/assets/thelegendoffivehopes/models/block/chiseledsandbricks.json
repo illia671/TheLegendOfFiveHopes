@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "illiasaddon:block/sandstonepng",
+    "up": "illiasaddon:block/sandstonepng",
+    "north": "illiasaddon:block/sandbrickswithcircle",
+    "east": "illiasaddon:block/sandbrickswithcircle",
+    "south": "illiasaddon:block/sandbrickswithcircle",
+    "west": "illiasaddon:block/sandbrickswithcircle",
+    "particle": "illiasaddon:block/sandstonepng"
+  },
+  "render_type": "solid"
+}

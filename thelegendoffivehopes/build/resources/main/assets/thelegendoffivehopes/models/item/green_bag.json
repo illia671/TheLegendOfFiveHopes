@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/greenbag",
+  "textures": {
+    "0": "illiasaddon:block/greenbag",
+    "particle": "illiasaddon:item/greenbag"
+  }
+}

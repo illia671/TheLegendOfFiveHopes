@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "boxaccess1"
+      },
+      "name": "default"
+    }
+  }
+}

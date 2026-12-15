@@ -1,0 +1,21 @@
+{
+  "parent": "illiasaddon:custom/phoenixmiraculous",
+  "textures": {
+    "1": "illiasaddon:block/ghonix_miraculous",
+    "particle": "illiasaddon:item/phoemixmiraculous"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:phoenix_miraculous_active_broken": 1
+      },
+      "model": "illiasaddon:item/phoenix_miraculous_active_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:phoenix_miraculous_active_s6": 1
+      },
+      "model": "illiasaddon:item/phoenix_miraculous_active_1"
+    }
+  ]
+}

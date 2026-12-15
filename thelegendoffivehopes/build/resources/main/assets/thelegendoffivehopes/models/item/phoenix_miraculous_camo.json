@@ -1,0 +1,69 @@
+{
+  "parent": "thelegendoffivehope:custom/notactive_phoenix_miraculous",
+  "textures": {
+    "1": "thelegendoffivehope:block/notactive_phoenix_miraculous",
+    "particle": "thelegendoffivehope:item/notactivephoenixmiraculous"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 0
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_0"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 1
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_1"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 2
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_2"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 3
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_3"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 4
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_4"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 5
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_5"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 6
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_6"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 7
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_7"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 8
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_8"
+    },
+    {
+      "predicate": {
+        "thelegendoffivehope:phoenix_miraculous_camo_phoenix_camo": 9
+      },
+      "model": "thelegendoffivehope:item/phoenix_miraculous_camo_9"
+    }
+  ]
+}

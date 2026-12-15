@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nastyas_miracle_stones_mod:custom/miracle_box_classic_particle"
+    },
+    "facing=east": {
+      "model": "nastyas_miracle_stones_mod:custom/miracle_box_classic_particle",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "nastyas_miracle_stones_mod:custom/miracle_box_classic_particle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "nastyas_miracle_stones_mod:custom/miracle_box_classic_particle",
+      "y": 270
+    }
+  }
+}

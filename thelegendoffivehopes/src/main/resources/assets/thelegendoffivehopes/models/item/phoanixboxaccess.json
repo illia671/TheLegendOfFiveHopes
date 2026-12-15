@@ -1,0 +1,27 @@
+{
+  "parent": "illiasaddon:custom/phoenix_boxaccess1",
+  "textures": {
+    "0": "illiasaddon:block/boxaccess1",
+    "particle": "illiasaddon:item/phoenixboxaccess1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:phoanixboxaccess_weapon2": 1
+      },
+      "model": "illiasaddon:item/phoanixboxaccess_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:phoanixboxaccess_phoenixweapon3": 1
+      },
+      "model": "illiasaddon:item/phoanixboxaccess_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:phoanixboxaccess_phoenixweapon4": 1
+      },
+      "model": "illiasaddon:item/phoanixboxaccess_2"
+    }
+  ]
+}

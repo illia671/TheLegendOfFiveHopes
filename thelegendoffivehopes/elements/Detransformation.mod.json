@@ -1,0 +1,9 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "U",
+    "keyBindingName": "Detransformation",
+    "keyBindingCategoryKey": "misc"
+  }
+}

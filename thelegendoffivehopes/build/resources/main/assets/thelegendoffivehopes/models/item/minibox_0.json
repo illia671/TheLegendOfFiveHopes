@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/minibox2",
+  "textures": {
+    "0": "illiasaddon:block/mini_box2_1",
+    "particle": "illiasaddon:item/mini_box2_1"
+  }
+}

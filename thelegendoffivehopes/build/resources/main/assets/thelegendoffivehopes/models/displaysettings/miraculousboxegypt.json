@@ -1,0 +1,100 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "texture_size": [
+    128,
+    128
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        -3.75,
+        -3.75
+      ],
+      "scale": [
+        0.4609375,
+        0.4921875,
+        0.482421875
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        -3.75,
+        -3.75
+      ],
+      "scale": [
+        0.4609375,
+        0.4921875,
+        0.482421875
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        9.25,
+        -10,
+        0
+      ],
+      "translation": [
+        4,
+        -2,
+        -3.75
+      ],
+      "scale": [
+        0.4609375,
+        0.4921875,
+        0.482421875
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        9.25,
+        -10,
+        0
+      ],
+      "translation": [
+        4,
+        -2,
+        -3.75
+      ],
+      "scale": [
+        0.4609375,
+        0.4921875,
+        0.482421875
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -148.44,
+        44.81,
+        -177.62
+      ],
+      "translation": [
+        0,
+        -3.75,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        9.25,
+        -10,
+        0
+      ],
+      "translation": [
+        4,
+        -2,
+        -3.75
+      ],
+      "scale": [
+        0.4609375,
+        0.4921875,
+        0.482421875
+      ]
+    }
+  },
+  "textures": {
+    "particle": "item/miraculousboxegypt"
+  }
+}

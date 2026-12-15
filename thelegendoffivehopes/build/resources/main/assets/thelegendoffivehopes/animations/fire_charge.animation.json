@@ -1,0 +1,40 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"charge": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 685, 0]
+						},
+						"3.0": {
+							"vector": [0, 1045, 0]
+						}
+					}
+				},
+				"wind": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, -357.5, 0]
+						},
+						"3.0": {
+							"vector": [0, -717.5, 0]
+						}
+					}
+				},
+				"bone": {
+					"position": {
+						"vector": [0, 10, 0]
+					},
+					"scale": {
+						"vector": [9, 9, 9]
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

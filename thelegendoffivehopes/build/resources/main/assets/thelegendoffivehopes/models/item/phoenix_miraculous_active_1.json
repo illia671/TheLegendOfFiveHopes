@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/phoenixmiraculouss6",
+  "textures": {
+    "1": "illiasaddon:block/phoenixmiraculouss6.json",
+    "particle": "illiasaddon:item/phoenixs6"
+  }
+}

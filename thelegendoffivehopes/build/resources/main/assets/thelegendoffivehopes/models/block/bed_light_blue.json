@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/bedlightblue",
+  "textures": {
+    "all": "illiasaddon:block/bedlightblue",
+    "particle": "illiasaddon:block/bedlightblue",
+    "0": "illiasaddon:block/bedlightblue"
+  },
+  "render_type": "cutout_mipped"
+}

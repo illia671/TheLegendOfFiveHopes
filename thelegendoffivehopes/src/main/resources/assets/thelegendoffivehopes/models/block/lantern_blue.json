@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/lanternblue",
+  "textures": {
+    "all": "illiasaddon:block/lanternblue",
+    "particle": "illiasaddon:block/lanternblue",
+    "0": "illiasaddon:block/lanternblue"
+  },
+  "render_type": "cutout_mipped"
+}

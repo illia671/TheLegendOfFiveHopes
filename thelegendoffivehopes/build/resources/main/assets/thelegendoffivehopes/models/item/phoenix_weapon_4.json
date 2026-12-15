@@ -1,0 +1,6 @@
+{
+  "parent": "thelegendoffivehopes:displaysettings/phoenix_weapon",
+  "textures": {
+    "layer0": "thelegendoffivehopes:item/phoenixweapon4_formodel"
+  }
+}

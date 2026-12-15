@@ -1,0 +1,27 @@
+{
+  "parent": "illiasaddon:custom/phoenix_phone",
+  "textures": {
+    "0": "illiasaddon:block/phoenphoenix1",
+    "particle": "illiasaddon:item/phoenixweaponphone1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:phoenix_phone_weapon2": 1
+      },
+      "model": "illiasaddon:item/phoenix_phone_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:phoenix_phone_phoenixweapon3": 1
+      },
+      "model": "illiasaddon:item/phoenix_phone_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:phoenix_phone_phoenixweapon4": 1
+      },
+      "model": "illiasaddon:item/phoenix_phone_2"
+    }
+  ]
+}

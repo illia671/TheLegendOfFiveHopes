@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/radio",
+  "textures": {
+    "0": "illiasaddon:block/radio",
+    "particle": "illiasaddon:item/radio"
+  }
+}

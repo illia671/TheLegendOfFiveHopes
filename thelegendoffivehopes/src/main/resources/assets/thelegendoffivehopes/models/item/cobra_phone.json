@@ -1,0 +1,33 @@
+{
+  "parent": "illiasaddon:custom/cobra_phone1",
+  "textures": {
+    "0": "illiasaddon:block/cobra_phone1",
+    "particle": "illiasaddon:item/cobra_phone1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "illiasaddon:cobra_phone_cobra_phone": 0
+      },
+      "model": "illiasaddon:item/cobra_phone_0"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_phone_cobra_phone": 1
+      },
+      "model": "illiasaddon:item/cobra_phone_1"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_phone_cobra_phone": 2
+      },
+      "model": "illiasaddon:item/cobra_phone_2"
+    },
+    {
+      "predicate": {
+        "illiasaddon:cobra_phone_cobra_phone": 3
+      },
+      "model": "illiasaddon:item/cobra_phone_3"
+    }
+  ]
+}

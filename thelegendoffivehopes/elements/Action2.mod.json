@@ -1,0 +1,12 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "H",
+    "keyBindingName": "Action 2",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "HKwamyRenounce"
+    }
+  }
+}

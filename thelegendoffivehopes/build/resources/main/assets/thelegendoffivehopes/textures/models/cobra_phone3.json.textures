@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "cobra_phone3"
+      },
+      "name": "default"
+    }
+  }
+}

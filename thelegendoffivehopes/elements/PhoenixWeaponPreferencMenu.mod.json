@@ -1,0 +1,134 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenix_menu.png",
+          "use1Xscale": true,
+          "x": 136,
+          "y": 32
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenPhoenixPreferencMenu"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 189,
+          "y": 176
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixweapon1preferenc.png",
+          "use1Xscale": true,
+          "x": 155,
+          "y": 36
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixweapon2preferenc.png",
+          "use1Xscale": true,
+          "x": 215,
+          "y": 36
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixweapon3preferenc.png",
+          "use1Xscale": true,
+          "x": 155,
+          "y": 84
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "phoenixweapon4preferenc.png",
+          "use1Xscale": true,
+          "x": 215,
+          "y": 84
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_weapon_empty_button",
+          "image": "phoenix_weapon_empty_button.png",
+          "hoveredImage": "phoenix_weapon_border_button.png",
+          "onClick": {
+            "name": "GivePhoenixWeapon1"
+          },
+          "x": 155,
+          "y": 35
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_weapon_empty_button1",
+          "image": "phoenix_weapon_empty_button.png",
+          "hoveredImage": "phoenix_weapon_border_button.png",
+          "onClick": {
+            "name": "GivePhoenixWeapon2"
+          },
+          "x": 215,
+          "y": 35
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_weapon_empty_button2",
+          "image": "phoenix_weapon_empty_button.png",
+          "hoveredImage": "phoenix_weapon_border_button.png",
+          "onClick": {
+            "name": "GivePhoenixWeapon3"
+          },
+          "x": 155,
+          "y": 84
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_phoenix_weapon_empty_button3",
+          "image": "phoenix_weapon_empty_button.png",
+          "hoveredImage": "phoenix_weapon_border_button.png",
+          "onClick": {
+            "name": "GivePhoenixWeapon4"
+          },
+          "x": 215,
+          "y": 84
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

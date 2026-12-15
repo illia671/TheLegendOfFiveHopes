@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/egyptian_pouch",
+  "textures": {
+    "0": "illiasaddon:block/egyptian_pouch",
+    "particle": "illiasaddon:item/egyptian_pouch"
+  }
+}

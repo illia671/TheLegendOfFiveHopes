@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/cobracamofelix",
+  "textures": {
+    "0": "illiasaddon:block/cobracamofelix",
+    "particle": "illiasaddon:item/cobracamo4"
+  }
+}

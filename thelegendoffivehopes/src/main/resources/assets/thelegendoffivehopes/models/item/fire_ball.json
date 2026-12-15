@@ -1,0 +1,6 @@
+{
+  "parent": "illiasaddon:displaysettings/fireball",
+  "textures": {
+    "layer0": "illiasaddon:item/fireball"
+  }
+}

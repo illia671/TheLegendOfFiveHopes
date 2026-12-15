@@ -1,0 +1,58 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "texture_size": [
+    128,
+    128
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "scale": [
+        0.20703125,
+        0.306640625,
+        0.22265625
+      ]
+    },
+    "thirdperson_lefthand": {
+      "scale": [
+        0.20703125,
+        0.306640625,
+        0.22265625
+      ]
+    },
+    "firstperson_righthand": {
+      "scale": [
+        0.20703125,
+        0.306640625,
+        0.22265625
+      ]
+    },
+    "firstperson_lefthand": {
+      "scale": [
+        0.20703125,
+        0.306640625,
+        0.22265625
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -140.27,
+        -44.08,
+        176.88
+      ],
+      "translation": [
+        0.5,
+        -2.5,
+        0
+      ],
+      "scale": [
+        0.6484375,
+        0.728515625,
+        0.68359375
+      ]
+    }
+  },
+  "textures": {
+    "particle": "item/phoanixmagickbox"
+  }
+}

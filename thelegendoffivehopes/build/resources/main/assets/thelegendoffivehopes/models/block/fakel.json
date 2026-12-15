@@ -1,0 +1,9 @@
+{
+  "parent": "illiasaddon:custom/fakel",
+  "textures": {
+    "all": "illiasaddon:block/fakel",
+    "particle": "illiasaddon:block/fakel",
+    "0": "illiasaddon:block/fakel"
+  },
+  "render_type": "cutout_mipped"
+}

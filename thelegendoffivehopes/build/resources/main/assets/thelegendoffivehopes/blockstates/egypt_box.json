@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "illiasaddon:custom/egypt_box_particle"
+    },
+    "facing=east": {
+      "model": "illiasaddon:custom/egypt_box_particle",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "illiasaddon:custom/egypt_box_particle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "illiasaddon:custom/egypt_box_particle",
+      "y": 270
+    }
+  }
+}

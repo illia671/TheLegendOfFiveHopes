@@ -1,0 +1,7 @@
+{
+  "parent": "illiasaddon:custom/fakelfire",
+  "textures": {
+    "1": "illiasaddon:block/fakelfire",
+    "particle": "illiasaddon:item/fakelfire"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "illiasaddon:item/guardian_pants_icon"
+  }
+}
